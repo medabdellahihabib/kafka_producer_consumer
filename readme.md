@@ -1,11 +1,11 @@
-# Kakfa streaming app
+# Kakfa streaming 
 
-### Producer script
+### Producer 
 
 Check the ```producer.js``` file for the client
 
 
-### Consumer script
+### Consumer 
 
 Check the ```consumer.js``` file
 
@@ -14,11 +14,6 @@ Check the ```consumer.js``` file
 
 Check the ```createTopic.js``` file
 
-
-To start the application(producer), run the ```start.sh``` shell script
-If there is a permissions issue, run ```chmod +x start.sh```
-
-To run the consumer script, run  ```node ./consumer.js```
 
 
 
